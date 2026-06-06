@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1bb566">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div id="nav">
+        <div class="navbar">
+            <a href="#game">GAME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT US</a>
+        </div>
+    </div>
+ 
+    <video autoplay loop muted src="videos/1000141676.mp4"></video>
+    
+    <div style="position: relative;" id="page1">
+        <div id="game">
+            <div class="wrapper">
+              <div class="space"></div>
+                <h1>Number Guessing Game</h1>
+                <div class="marquee">
+                    <marquee  direction="left" scrollamount="12" loop="infinite">
+                      <p style="font-size: 4rem;">Try and guess a random number between 1 and  100!   </p>
+                   </marquee>
+                </div>
+                <div class="border">
+                  <div class="p">
+                    <p>You Have Only 10 Attempts to Guess The Right Number.</p>
+                  </div>
+                </div>
+                <div class="center">
+                  <label for="guessField" id="guess" >Enter Your Guess</label>
+                  <form class="form">
+                    <input type="text" inputmode="numeric" id="guessField" class="guessField" min="1" max="100">
+                    <input type="submit" id="subt" class="guessSubmit" value="Submit guess" >
+                  </form>
+                  <div class="resultParas">
+                      <p>Score : <span class="score">100</span></p>  
+                        <p>Previous Guess : <span class="guesses"></span></p>
+                        <p>Remaining Guesses : <span class="remaining">10</span></p>
+                        <p class="lowOrHi"></p>
+                      </div>
+                    </div>
+                  </div>
+        </div>
+
+        
+
+    </div>
+<div class="space"></div>
+    <div id="about">
+  <h2>About The Game</h2>
+  <p>
+    Number Guessing Game is a fun logic-based browser game where you need to
+    guess a random number from 1 to 100 within 10 attempts.
+  </p>
+
+  <div class="about-boxes">
+    <div class="about-card">
+      <h3>🎯 Objective</h3>
+      <p>Guess the correct random number before your 10 attempts run out.</p>
+    </div>
+
+    <div class="about-card">
+      <h3>🧠 Challenge</h3>
+      <p>Use the "too high" and "too low" hints to improve your next guess.</p>
+    </div>
+
+    <div class="about-card">
+      <h3>💻 Built With</h3>
+      <p>HTML, CSS, and JavaScript for interactive front-end gameplay.</p>
+    </div>
+  </div>
+</div>
+
+<div id="contact">
+  <h2>Contact Us</h2>
+  <p>
+    Have feedback, suggestions, or ideas to improve the game?  
+    Feel free to get in touch and share your thoughts.
+  </p>
+
+  <div class="contact-boxes">
+    <div class="contact-card">
+      <h3>📧 Email</h3>
+      <p>yourname@example.com</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>💻 GitHub</h3>
+      <p>github.com/yourusername</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>📱 Social</h3>
+      <p>Follow for more web projects and updates.</p>
+    </div>
+  </div>
+</div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
