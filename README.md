@@ -1,5 +1,5 @@
 # 🎯 Number Guessing Game
-
+## Live = https://mahendratiwari969668.github.io/Guess-the-number-/
 A fun and interactive Number Guessing Game built using HTML, CSS, and JavaScript. Players must guess a randomly generated number between **1 and 100** within **10 attempts**.
 
 ## 🚀 Features
